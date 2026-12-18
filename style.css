@@ -19,6 +19,7 @@ body {
   line-height: 1.65;
   background: #fff;
   -webkit-font-smoothing: antialiased;
+  display: flex; flex-direction: column; min-height: 100vh;
 }
 a { color: var(--brand); }
 a:hover { color: var(--c3); }
@@ -60,7 +61,7 @@ nav a[aria-current="page"], nav a:hover { border-bottom-color: var(--accent); co
 .banner p { margin: 12px 0 0; font-size: 1.05rem; opacity: .92; }
 
 /* Layout */
-main { max-width: 1080px; margin: 0 auto; padding: 16px 24px 64px; }
+main { flex: 1 0 auto; width: 100%; max-width: 1080px; margin: 0 auto; padding: 16px 24px 64px; }
 section { padding: 36px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 72px; }
 section:last-child { border-bottom: none; }
 main p, main ol { max-width: 75ch; }
