@@ -79,6 +79,8 @@ ol li { margin-bottom: 8px; }
 .topic h3 { color: var(--ink); margin: 0; line-height: 1.4; }
 .topic ul { margin: 0; padding-left: 18px; columns: 2; column-gap: 40px; }
 .topic li { break-inside: avoid; margin-bottom: 6px; }
+.topic:last-child { border-bottom: none; }
+tbody tr:last-child > * { border-bottom: none; }
 
 /* Tables */
 table { width: 100%; border-collapse: collapse; font-size: .95rem; }
