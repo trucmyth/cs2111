@@ -94,6 +94,7 @@ td.num { white-space: nowrap; font-weight: 600; }
   font-size: 2rem; font-weight: 700; color: var(--brand);
 }
 .person .role { color: var(--muted); font-size: .9rem; }
+.photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 12px; border: 3px solid var(--line); }
 .tbc { color: var(--accent); font-style: italic; }
 .note { background: #fff7ed; border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 4px; font-size: .93rem; }
 
