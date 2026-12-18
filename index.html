@@ -4,18 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CS2111 Human-Centred Computing</title>
+  <meta name="description" content="This course introduces Human-Centred Computing as a foundational approach to designing computing systems that fit human needs, abilities, and values.">
   <meta property="og:title" content="CS2111 Human-Centred Computing">
   <meta property="og:type" content="website">
   <meta property="og:description" content="This course introduces Human-Centred Computing as a foundational approach to designing computing systems that fit human needs, abilities, and values.">
-  <link rel="stylesheet" href="style.css?v=8">
+  <meta property="og:image" content="nus-logo.png">
+  <link rel="icon" type="image/png" href="nus-logo.png">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to main content</a>
+
 <header class="topbar">
   <div class="inner">
-    <a class="brand" href="index.html"><img class="logo" src="nus-logo.png" alt="NUS logo"><span class="title">CS2111 Human-Centred Computing</span></a>
-    <nav>
-      <a href="index.html" class="active">Home</a>
+    <a class="brand" href="index.html"><img class="logo" src="nus-logo.png" alt="NUS logo" width="33" height="42"><span class="title">CS2111 Human-Centred Computing</span></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="schedule.html">Schedule</a>
     </nav>
   </div>
@@ -26,7 +31,7 @@
   <p>AY2026/27 Semester 2 · Computer Science · School of Computing</p>
 </div>
 
-<main>
+<main id="main">
 
   <section id="description">
     <h2>Course Description</h2>
@@ -36,7 +41,7 @@
 
   <section id="outcomes">
     <h2>Learning Outcomes</h2>
-    <ol class="aims">
+    <ol>
       <li>Apply a user-centred design process to frame problems, elicit user needs, and generate design requirements grounded in empirical evidence.</li>
       <li>Design and prototype interactive systems at multiple fidelities, comparing alternative solutions and justifying design decisions using established HCI principles.</li>
       <li>Evaluate interactive systems using inspection and user-based methods, and interpret findings to inform iterative improvement.</li>
@@ -47,7 +52,7 @@
 
   <section id="syllabus">
     <h2>Syllabus</h2>
-    <p>Indicative list of topics (not necessarily taught in order)</p>
+    <p class="muted">Indicative list of topics (not necessarily taught in order)</p>
     <div class="topics">
       <div class="topic">
         <h3>User, Task, Context</h3>
@@ -100,17 +105,19 @@
   <section id="assessments">
     <h2>Assessment</h2>
     <div class="bar" role="img" aria-label="Assessment weightage: Class Participation 10%, Project/Group Project 30%, Assignments 30%, Final Exam 30%">
-      <span class="c1" style="width:10%">10%</span>
-      <span class="c2" style="width:30%">30%</span>
-      <span class="c3" style="width:30%">30%</span>
-      <span class="c4" style="width:30%">30%</span>
+      <span class="c1 w10">10%</span>
+      <span class="c2 w30">30%</span>
+      <span class="c3 w30">30%</span>
+      <span class="c4 w30">30%</span>
     </div>
-    <table>
-      <tr><th>Component</th><th>Weightage</th><th>Notes</th></tr>
-      <tr><td><span class="dot c1"></span>Class Participation</td><td class="num">10%</td><td></td></tr>
-      <tr><td><span class="dot c2"></span>Project/Group Project</td><td class="num">30%</td><td></td></tr>
-      <tr><td><span class="dot c3"></span>Assignments</td><td class="num">30%</td><td>Three assignments (10%) each</td></tr>
-      <tr><td><span class="dot c4"></span>Final Exam</td><td class="num">30%</td><td></td></tr>
+    <table class="data">
+      <thead><tr><th scope="col">Component</th><th scope="col" class="num">Weightage</th></tr></thead>
+      <tbody>
+        <tr><td><div class="comp"><span class="dot c1"></span><span>Class Participation</span></div></td><td class="num">10%</td></tr>
+        <tr><td><div class="comp"><span class="dot c2"></span><span>Project/Group Project</span></div></td><td class="num">30%</td></tr>
+        <tr><td><div class="comp"><span class="dot c3"></span><span>Assignments<span class="sub">Three assignments (10%) each</span></span></div></td><td class="num">30%</td></tr>
+        <tr><td><div class="comp"><span class="dot c4"></span><span>Final Exam</span></div></td><td class="num">30%</td></tr>
+      </tbody>
     </table>
   </section>
 
@@ -118,7 +125,7 @@
     <h2>Instructor</h2>
     <div class="people">
       <div class="person">
-        <img class="photo" src="yclee.jpg" alt="Yi-Chieh Lee">
+        <img class="photo" src="yclee.jpg" alt="A/Prof. Yi-Chieh (EJ) Lee" width="120" height="120">
         <h3>A/Prof. Yi-Chieh (EJ) Lee</h3>
         <div class="role">Email: <a href="mailto:yclee@nus.edu.sg">yclee@nus.edu.sg</a></div>
         <div class="role">Office: AS6-04-05</div>
@@ -130,17 +137,17 @@
     <h2>Teaching Assistants</h2>
     <div class="people">
       <div class="person">
-        <img class="photo" src="peihua.jpg" alt="Pei-Hua Tsai">
+        <img class="photo" src="peihua.jpg" alt="Pei-Hua Tsai" width="120" height="120">
         <h3>Pei-Hua Tsai</h3>
         <div class="role">Email: <a href="mailto:peihua.tsai@u.nus.edu">peihua.tsai@u.nus.edu</a></div>
       </div>
       <div class="person">
-        <img class="photo" src="mynguyen.jpg" alt="My Nguyen">
+        <img class="photo" src="mynguyen.jpg" alt="My Nguyen" width="120" height="120">
         <h3>My Nguyen</h3>
         <div class="role">Email: <a href="mailto:trucmy@u.nus.edu">trucmy@u.nus.edu</a></div>
       </div>
       <div class="person">
-        <img class="photo" src="mypark.jpg" alt="Minyoung Park">
+        <img class="photo" src="mypark.jpg" alt="Minyoung Park" width="120" height="120">
         <h3>Minyoung Park</h3>
         <div class="role">Email: <a href="mailto:mypark@u.nus.edu">mypark@u.nus.edu</a></div>
       </div>
@@ -150,25 +157,29 @@
   <section id="workload">
     <h2>Credits &amp; Workload</h2>
     <p>CS2111 is a 4-Unit course.</p>
-    <p>Weekly workload hours: <strong>10</strong></p>
-    <table>
-      <tr><th>Activity</th><th>Hours</th><th>Notes</th></tr>
-      <tr><td>Lecture</td><td class="num">2</td><td></td></tr>
-      <tr><td>Laboratory</td><td class="num">2</td><td></td></tr>
-      <tr><td>Project/Assignment</td><td class="num">5</td><td></td></tr>
-      <tr><td>Others, include preparatory work</td><td class="num">1</td><td>This includes self-study, preparation, and groupwork discussion time for student.</td></tr>
+    <table class="data">
+      <thead><tr><th scope="col">Activity</th><th scope="col" class="num">Hours / week</th></tr></thead>
+      <tbody>
+        <tr><td>Lecture</td><td class="num">2</td></tr>
+        <tr><td>Laboratory</td><td class="num">2</td></tr>
+        <tr><td>Project/Assignment</td><td class="num">5</td></tr>
+        <tr><td>Others, include preparatory work<span class="sub">This includes self-study, preparation, and groupwork discussion time for student.</span></td><td class="num">1</td></tr>
+        <tr class="total"><td>Total</td><td class="num">10</td></tr>
+      </tbody>
     </table>
   </section>
 
   <section id="info">
     <h2>Course Information</h2>
-    <table>
-      <tr><td>Semester</td><td>AY2026/27 Semester 2</td></tr>
-      <tr><td>Units</td><td>4</td></tr>
-      <tr><td>Pre-requisite(s)</td><td>(CS1010 or its equivalent) or NM2207</td></tr>
-      <tr><td>Grading basis</td><td>Graded</td></tr>
-      <tr><td>Final exam</td><td>04-May-2027, 1:00 PM (1.5 hrs)</td></tr>
-      <tr><td>Course level</td><td>Undergraduate</td></tr>
+    <table class="data kv">
+      <tbody>
+        <tr><th scope="row">Semester</th><td>AY2026/27 Semester 2</td></tr>
+        <tr><th scope="row">Units</th><td>4</td></tr>
+        <tr><th scope="row">Pre-requisite(s)</th><td>(CS1010 or its equivalent) or NM2207</td></tr>
+        <tr><th scope="row">Grading basis</th><td>Graded</td></tr>
+        <tr><th scope="row">Final exam</th><td>04-May-2027, 1:00 PM (1.5 hrs)</td></tr>
+        <tr><th scope="row">Course level</th><td>Undergraduate</td></tr>
+      </tbody>
     </table>
   </section>
 
