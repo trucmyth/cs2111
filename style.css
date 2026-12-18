@@ -109,7 +109,7 @@ footer { background: var(--bg-soft); color: var(--muted); text-align: center; fo
 /* Syllabus rows */
 .topics { border-top: 1px solid var(--line); margin-top: 12px; }
 .topic { display: grid; grid-template-columns: 280px 1fr; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--line); }
-.topic h3 { color: var(--brand); margin: 0; line-height: 1.4; align-self: start; }
+.topic h3 { color: var(--ink); margin: 0; line-height: 1.4; align-self: start; }
 .topic ul { margin: 0; padding-left: 18px; columns: 2; column-gap: 40px; }
 .topic li { break-inside: avoid; margin-bottom: 6px; }
 @media (max-width: 700px) {
