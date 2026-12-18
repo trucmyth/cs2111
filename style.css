@@ -119,3 +119,4 @@ footer { background: var(--bg-soft); color: var(--muted); text-align: center; fo
   nav { display: flex; white-space: nowrap; }
   nav a { padding: 6px 0; margin-left: 12px; }
 }
+.nusmod a { overflow-wrap: anywhere; }
