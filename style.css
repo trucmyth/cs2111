@@ -105,3 +105,17 @@ footer { background: var(--bg-soft); color: var(--muted); text-align: center; fo
   nav a { margin-left: 16px; }
   .brand .title { font-size: .9rem; }
 }
+
+/* Syllabus rows */
+.topics { border-top: 1px solid var(--line); margin-top: 12px; }
+.topic { display: grid; grid-template-columns: 280px 1fr; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.topic h3 { color: var(--brand); margin: 0; padding-left: 12px; border-left: 4px solid var(--accent); line-height: 1.4; align-self: start; }
+.topic ul { margin: 0; padding-left: 18px; columns: 2; column-gap: 40px; }
+.topic li { break-inside: avoid; margin-bottom: 6px; }
+@media (max-width: 700px) {
+  .topic { grid-template-columns: 1fr; gap: 10px; }
+  .topic ul { columns: 1; }
+  .topbar .inner { gap: 12px; }
+  nav { display: flex; white-space: nowrap; }
+  nav a { padding: 6px 0; margin-left: 12px; }
+}
